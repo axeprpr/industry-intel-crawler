@@ -1,0 +1,75 @@
+version: 1
+notes: 关键词分为政策、新闻、企业事件、价格指标四类，可用于搜索、归类和初步匹配。
+
+keywords:
+  - industry_code: solar_pv
+    policy: [光伏, 太阳能发电, 分布式光伏, 集中式光伏, 组件, 硅料, 硅片, 电池片]
+    news: [光伏装机, 光伏招标, 光伏产能, 硅料价格, 光伏出海]
+    company_event: [扩产, 停产, 投产, 签单, 中标, 并购, 定增]
+    indicator: [PPI, 价格指数, 硅料价格, 组件价格]
+
+  - industry_code: lithium_battery
+    policy: [锂电, 动力电池, 储能电池, 正极, 负极, 隔膜, 电解液]
+    news: [电池装机, 碳酸锂, 电池回收, 产能规划, 电池出口]
+    company_event: [扩产, 合资, 定点, 量产, 并购, 融资]
+    indicator: [PPI, 碳酸锂价格, 钴价, 镍价]
+
+  - industry_code: energy_storage
+    policy: [储能, 新型储能, 电化学储能, 虚拟电厂, 峰谷电价]
+    news: [储能项目, 储能招标, 独立储能, 用户侧储能]
+    company_event: [签约, 中标, EPC, 并网, 扩产]
+    indicator: [储能装机, 储能系统价格]
+
+  - industry_code: semiconductor
+    policy: [半导体, 集成电路, 芯片, 晶圆, 封测, EDA, 国产替代]
+    news: [晶圆厂, 稼动率, 芯片出货, 晶圆代工, 封测订单]
+    company_event: [投片, 扩产, 新品发布, 客户导入, 并购]
+    indicator: [价格指数, 稼动率, 出口额]
+
+  - industry_code: biopharma
+    policy: [生物医药, 医保谈判, 集采, 医疗器械注册, 临床试验]
+    news: [创新药, NDA, BLA, 医疗器械, 临床进展]
+    company_event: [获批, 临床, license-out, BD合作, 并购]
+    indicator: [行业景气指数, 出口额]
+
+  - industry_code: auto_industry
+    policy: [汽车, 新能源汽车, 以旧换新, 智能网联汽车, 汽车下乡]
+    news: [销量, 交付, 价格战, 渠道, 出海]
+    company_event: [定点, 新车发布, 召回, 投产, 融资]
+    indicator: [汽车产量, 销量, 出口额, 价格指数]
+
+  - industry_code: advanced_manufacturing
+    policy: [高端制造, 智能制造, 工业机器人, 工业自动化, 机床]
+    news: [设备更新, 机器人出货, 自动化改造, 工业软件]
+    company_event: [中标, 扩产, 新产品, 并购]
+    indicator: [PMI, 产能利用率, 工业增加值]
+
+  - industry_code: petrochemical
+    policy: [石化, 化工, 精细化工, 新材料, 化肥, 农药]
+    news: [开工率, 价格上涨, 价差, 检修, 库存]
+    company_event: [检修, 复产, 扩产, 投资, 并购]
+    indicator: [PPI, 开工率, 价格指数]
+
+  - industry_code: steel_nonferrous
+    policy: [钢铁, 有色金属, 稀土, 电解铝, 粗钢调控]
+    news: [钢价, 铜价, 铝价, 稀土价格, 限产]
+    company_event: [减产, 检修, 投产, 资源并购]
+    indicator: [PPI, 价格指数, 产量, 产能利用率]
+
+  - industry_code: power_utility
+    policy: [电力, 电价改革, 容量电价, 电力现货, 输配电价]
+    news: [用电量, 装机, 来水, 煤价, 电网投资]
+    company_event: [机组投产, 中标, 并网, 资本开支]
+    indicator: [用电量, 装机容量, 发电量]
+
+  - industry_code: logistics_supply_chain
+    policy: [物流, 降本增效, 冷链物流, 现代物流, 港航]
+    news: [快递件量, 运价指数, 港口吞吐量, 航运]
+    company_event: [开仓, 收购, 航线开通, 合作]
+    indicator: [吞吐量, 运价指数, 进出口总额]
+
+  - industry_code: digital_economy
+    policy: [数字经济, 人工智能, 算力, 云计算, 数据要素, 网络安全]
+    news: [大模型, 云服务, 算力中心, 工业互联网, 数据安全]
+    company_event: [发布会, 合作, 融资, 收购, 商业化]
+    indicator: [投资额, 行业景气指数]

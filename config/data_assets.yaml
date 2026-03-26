@@ -1,0 +1,132 @@
+assets:
+  - code: policy_release
+    name: 产业政策发布
+    priority: P0
+    update_frequency: daily
+    coverage: [industry, region]
+    storage_model: intelligence_event
+    event_type: policy
+    notes: 按行业分类，尽量沉淀省市区维度
+    source_categories: [government_portal, regulator_site, local_government]
+
+  - code: company_sentiment
+    name: 企业舆情/新闻
+    priority: P0
+    update_frequency: realtime
+    coverage: [industry, company]
+    storage_model: intelligence_event
+    event_type: company_sentiment
+    notes: 支持情绪极性与热度计算
+    source_categories: [media, rss, company_site, exchange_announcement]
+
+  - code: industry_news
+    name: 行业新闻聚合
+    priority: P0
+    update_frequency: daily
+    coverage: [industry]
+    storage_model: intelligence_event
+    event_type: industry_news
+    notes: 支持去重与主题聚类
+    source_categories: [media, association, portal]
+
+  - code: industry_ppi
+    name: 行业PPI/价格指数
+    priority: P0
+    update_frequency: monthly
+    coverage: [industry, region]
+    storage_model: indicator_observation
+    indicator_code: industry_ppi
+    notes: 优先保留环比、同比和基期
+    source_categories: [stats_bureau, association]
+
+  - code: head_company_updates
+    name: 行业头部企业动态
+    priority: P1
+    update_frequency: daily_or_weekly
+    coverage: [industry, company]
+    storage_model: intelligence_event
+    event_type: company_update
+    notes: 重点保留公告、产能、投资、重大经营变动
+    source_categories: [company_site, exchange_announcement, media]
+
+  - code: funding_mna
+    name: 行业融资/并购事件
+    priority: P1
+    update_frequency: daily
+    coverage: [industry, company]
+    storage_model: intelligence_event
+    event_type: funding_mna
+    notes: 建议拆分融资、并购、股权转让、战略投资
+    source_categories: [media, exchange_announcement, registry_change]
+
+  - code: industry_pmi
+    name: 行业PMI/景气指数
+    priority: P2
+    update_frequency: monthly
+    coverage: [industry]
+    storage_model: indicator_observation
+    indicator_code: industry_pmi
+    source_categories: [stats_bureau, association]
+
+  - code: output_capacity
+    name: 行业产量/产能利用率
+    priority: P2
+    update_frequency: monthly
+    coverage: [industry, region]
+    storage_model: indicator_observation
+    indicator_code: output_capacity
+    source_categories: [stats_bureau, association]
+
+  - code: electricity_consumption
+    name: 行业用电量
+    priority: P2
+    update_frequency: monthly
+    coverage: [industry, region]
+    storage_model: indicator_observation
+    indicator_code: electricity_consumption
+    source_categories: [energy_admin, grid_company]
+
+  - code: import_export_total
+    name: 行业进出口总额
+    priority: P2
+    update_frequency: monthly
+    coverage: [industry, region]
+    storage_model: indicator_observation
+    indicator_code: import_export_total
+    source_categories: [customs, trade_portal]
+
+  - code: avg_financial_metrics
+    name: 行业平均财务指标
+    priority: P2
+    update_frequency: quarterly_or_yearly
+    coverage: [industry]
+    storage_model: indicator_observation
+    indicator_code: avg_financial_metrics
+    source_categories: [annual_report, stats_bureau, financial_terminal]
+
+  - code: avg_tax_burden
+    name: 行业平均税负率
+    priority: P2
+    update_frequency: yearly
+    coverage: [industry]
+    storage_model: indicator_observation
+    indicator_code: avg_tax_burden
+    source_categories: [tax_bureau, financial_terminal]
+
+  - code: judicial_risk_baseline
+    name: 行业司法风险基准
+    priority: P2
+    update_frequency: quarterly
+    coverage: [industry, region]
+    storage_model: indicator_observation
+    indicator_code: judicial_risk_baseline
+    source_categories: [court, legal_data_vendor]
+
+  - code: company_registry_stats
+    name: 同行业企业注吊销/新设统计
+    priority: P2
+    update_frequency: monthly
+    coverage: [industry, region]
+    storage_model: indicator_observation
+    indicator_code: company_registry_stats
+    source_categories: [market_regulation, enterprise_registry]

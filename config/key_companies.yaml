@@ -1,0 +1,178 @@
+version: 1
+notes: 每个行业优先配置头部企业，便于企业动态、舆情和融资并购事件归类。
+
+companies:
+  - industry_code: solar_pv
+    companies:
+      - { name: 隆基绿能, aliases: [隆基, LONGi], ticker: "601012.SH", is_key_company: true }
+      - { name: 通威股份, aliases: [通威], ticker: "600438.SH", is_key_company: true }
+      - { name: 晶科能源, aliases: [晶科], ticker: "688223.SH", is_key_company: true }
+      - { name: 天合光能, aliases: [天合], ticker: "688599.SH", is_key_company: true }
+      - { name: 阳光电源, aliases: [阳光电源], ticker: "300274.SZ", is_key_company: true }
+
+  - industry_code: lithium_battery
+    companies:
+      - { name: 宁德时代, aliases: [CATL], ticker: "300750.SZ", is_key_company: true }
+      - { name: 比亚迪, aliases: [BYD], ticker: "002594.SZ", is_key_company: true }
+      - { name: 亿纬锂能, aliases: [亿纬], ticker: "300014.SZ", is_key_company: true }
+      - { name: 国轩高科, aliases: [国轩], ticker: "002074.SZ", is_key_company: true }
+      - { name: 孚能科技, aliases: [孚能], ticker: "688567.SH", is_key_company: true }
+
+  - industry_code: energy_storage
+    companies:
+      - { name: 阳光电源, aliases: [阳光电源], ticker: "300274.SZ", is_key_company: true }
+      - { name: 科华数据, aliases: [科华], ticker: "002335.SZ", is_key_company: true }
+      - { name: 派能科技, aliases: [派能], ticker: "688063.SH", is_key_company: true }
+      - { name: 南都电源, aliases: [南都], ticker: "300068.SZ", is_key_company: true }
+      - { name: 上能电气, aliases: [上能], ticker: "300827.SZ", is_key_company: true }
+
+  - industry_code: wafer_fab
+    companies:
+      - { name: 中芯国际, aliases: [SMIC], ticker: "688981.SH", is_key_company: true }
+      - { name: 华虹公司, aliases: [华虹], ticker: "688347.SH", is_key_company: true }
+      - { name: 上海积塔半导体, aliases: [积塔半导体], ticker: "", is_key_company: true }
+
+  - industry_code: chip_design
+    companies:
+      - { name: 海光信息, aliases: [海光], ticker: "688041.SH", is_key_company: true }
+      - { name: 寒武纪, aliases: [寒武纪], ticker: "688256.SH", is_key_company: true }
+      - { name: 兆易创新, aliases: [兆易], ticker: "603986.SH", is_key_company: true }
+      - { name: 韦尔股份, aliases: [韦尔], ticker: "603501.SH", is_key_company: true }
+      - { name: 澜起科技, aliases: [澜起], ticker: "688008.SH", is_key_company: true }
+
+  - industry_code: packaging_testing
+    companies:
+      - { name: 长电科技, aliases: [长电], ticker: "600584.SH", is_key_company: true }
+      - { name: 通富微电, aliases: [通富], ticker: "002156.SZ", is_key_company: true }
+      - { name: 华天科技, aliases: [华天], ticker: "002185.SZ", is_key_company: true }
+
+  - industry_code: innovative_drugs
+    companies:
+      - { name: 恒瑞医药, aliases: [恒瑞], ticker: "600276.SH", is_key_company: true }
+      - { name: 百济神州, aliases: [百济], ticker: "688235.SH", is_key_company: true }
+      - { name: 信达生物, aliases: [信达], ticker: "", is_key_company: true }
+      - { name: 君实生物, aliases: [君实], ticker: "688180.SH", is_key_company: true }
+
+  - industry_code: medical_devices
+    companies:
+      - { name: 迈瑞医疗, aliases: [迈瑞], ticker: "300760.SZ", is_key_company: true }
+      - { name: 联影医疗, aliases: [联影], ticker: "688271.SH", is_key_company: true }
+      - { name: 乐普医疗, aliases: [乐普], ticker: "300003.SZ", is_key_company: true }
+
+  - industry_code: cxo
+    companies:
+      - { name: 药明康德, aliases: [药明], ticker: "603259.SH", is_key_company: true }
+      - { name: 康龙化成, aliases: [康龙], ticker: "300759.SZ", is_key_company: true }
+      - { name: 泰格医药, aliases: [泰格], ticker: "300347.SZ", is_key_company: true }
+
+  - industry_code: ev
+    companies:
+      - { name: 比亚迪, aliases: [BYD], ticker: "002594.SZ", is_key_company: true }
+      - { name: 上汽集团, aliases: [上汽], ticker: "600104.SH", is_key_company: true }
+      - { name: 上汽大众, aliases: [上汽大众], ticker: "", is_key_company: true }
+      - { name: 广汽集团, aliases: [广汽], ticker: "601238.SH", is_key_company: true }
+      - { name: 奇瑞汽车, aliases: [奇瑞, 奇瑞汽车], ticker: "", is_key_company: true }
+      - { name: 蔚来, aliases: [NIO], ticker: "", is_key_company: true }
+      - { name: 理想汽车, aliases: [理想], ticker: "", is_key_company: true }
+      - { name: 小鹏汽车, aliases: [小鹏], ticker: "", is_key_company: true }
+
+  - industry_code: auto_parts
+    companies:
+      - { name: 福耀玻璃, aliases: [福耀], ticker: "600660.SH", is_key_company: true }
+      - { name: 拓普集团, aliases: [拓普], ticker: "601689.SH", is_key_company: true }
+      - { name: 德赛西威, aliases: [德赛西威], ticker: "002920.SZ", is_key_company: true }
+      - { name: 华域汽车, aliases: [华域], ticker: "600741.SH", is_key_company: true }
+
+  - industry_code: intelligent_driving
+    companies:
+      - { name: 地平线, aliases: [地平线机器人], ticker: "", is_key_company: true }
+      - { name: 黑芝麻智能, aliases: [黑芝麻], ticker: "", is_key_company: true }
+      - { name: 德赛西威, aliases: [德赛西威], ticker: "002920.SZ", is_key_company: true }
+      - { name: 中科创达, aliases: [创达], ticker: "300496.SZ", is_key_company: true }
+
+  - industry_code: industrial_robot
+    companies:
+      - { name: 埃斯顿, aliases: [埃斯顿], ticker: "002747.SZ", is_key_company: true }
+      - { name: 新松机器人, aliases: [新松], ticker: "300024.SZ", is_key_company: true }
+      - { name: 汇川技术, aliases: [汇川], ticker: "300124.SZ", is_key_company: true }
+
+  - industry_code: industrial_automation
+    companies:
+      - { name: 汇川技术, aliases: [汇川], ticker: "300124.SZ", is_key_company: true }
+      - { name: 中控技术, aliases: [中控], ticker: "688777.SH", is_key_company: true }
+      - { name: 信捷电气, aliases: [信捷], ticker: "603416.SH", is_key_company: true }
+
+  - industry_code: basic_chemicals
+    companies:
+      - { name: 万华化学, aliases: [万华], ticker: "600309.SH", is_key_company: true }
+      - { name: 荣盛石化, aliases: [荣盛], ticker: "002493.SZ", is_key_company: true }
+      - { name: 恒力石化, aliases: [恒力], ticker: "600346.SH", is_key_company: true }
+
+  - industry_code: new_materials
+    companies:
+      - { name: 金发科技, aliases: [金发], ticker: "600143.SH", is_key_company: true }
+      - { name: 中材科技, aliases: [中材], ticker: "002080.SZ", is_key_company: true }
+      - { name: 光威复材, aliases: [光威], ticker: "300699.SZ", is_key_company: true }
+
+  - industry_code: steel
+    companies:
+      - { name: 宝钢股份, aliases: [宝钢], ticker: "600019.SH", is_key_company: true }
+      - { name: 河钢股份, aliases: [河钢], ticker: "000709.SZ", is_key_company: true }
+      - { name: 鞍钢股份, aliases: [鞍钢], ticker: "000898.SZ", is_key_company: true }
+
+  - industry_code: copper_aluminum
+    companies:
+      - { name: 中国铝业, aliases: [中铝], ticker: "601600.SH", is_key_company: true }
+      - { name: 云铝股份, aliases: [云铝], ticker: "000807.SZ", is_key_company: true }
+      - { name: 江西铜业, aliases: [江铜], ticker: "600362.SH", is_key_company: true }
+
+  - industry_code: rare_earth
+    companies:
+      - { name: 北方稀土, aliases: [北方稀土], ticker: "600111.SH", is_key_company: true }
+      - { name: 中国稀土, aliases: [中国稀土], ticker: "000831.SZ", is_key_company: true }
+      - { name: 盛和资源, aliases: [盛和], ticker: "600392.SH", is_key_company: true }
+
+  - industry_code: thermal_power
+    companies:
+      - { name: 华能国际, aliases: [华能], ticker: "600011.SH", is_key_company: true }
+      - { name: 华电国际, aliases: [华电], ticker: "600027.SH", is_key_company: true }
+      - { name: 国电电力, aliases: [国电], ticker: "600795.SH", is_key_company: true }
+
+  - industry_code: power_grid
+    companies:
+      - { name: 国电南瑞, aliases: [南瑞], ticker: "600406.SH", is_key_company: true }
+      - { name: 许继电气, aliases: [许继], ticker: "000400.SZ", is_key_company: true }
+      - { name: 平高电气, aliases: [平高], ticker: "600312.SH", is_key_company: true }
+
+  - industry_code: express_delivery
+    companies:
+      - { name: 顺丰控股, aliases: [顺丰], ticker: "002352.SZ", is_key_company: true }
+      - { name: 圆通速递, aliases: [圆通], ticker: "600233.SH", is_key_company: true }
+      - { name: 韵达股份, aliases: [韵达], ticker: "002120.SZ", is_key_company: true }
+      - { name: 中通快递, aliases: [中通], ticker: "", is_key_company: true }
+
+  - industry_code: port_shipping
+    companies:
+      - { name: 中远海控, aliases: [中远海控], ticker: "601919.SH", is_key_company: true }
+      - { name: 上港集团, aliases: [上港], ticker: "600018.SH", is_key_company: true }
+      - { name: 招商轮船, aliases: [招商轮船], ticker: "601872.SH", is_key_company: true }
+
+  - industry_code: cloud_computing
+    companies:
+      - { name: 阿里云, aliases: [阿里云], ticker: "", is_key_company: true }
+      - { name: 腾讯云, aliases: [腾讯云], ticker: "", is_key_company: true }
+      - { name: 华为云, aliases: [华为云], ticker: "", is_key_company: true }
+      - { name: 金山办公, aliases: [金山办公], ticker: "688111.SH", is_key_company: true }
+
+  - industry_code: ai
+    companies:
+      - { name: 百度, aliases: [Baidu, 文心], ticker: "", is_key_company: true }
+      - { name: 科大讯飞, aliases: [讯飞], ticker: "002230.SZ", is_key_company: true }
+      - { name: 商汤科技, aliases: [商汤], ticker: "", is_key_company: true }
+      - { name: 寒武纪, aliases: [寒武纪], ticker: "688256.SH", is_key_company: true }
+
+  - industry_code: cyber_security
+    companies:
+      - { name: 奇安信, aliases: [奇安信], ticker: "688561.SH", is_key_company: true }
+      - { name: 深信服, aliases: [深信服], ticker: "300454.SZ", is_key_company: true }
+      - { name: 启明星辰, aliases: [启明星辰], ticker: "002439.SZ", is_key_company: true }

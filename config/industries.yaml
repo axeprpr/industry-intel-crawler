@@ -1,0 +1,358 @@
+version: 1
+taxonomy: cn_industry_intel_v1
+notes: 初始行业枚举，优先服务政策、新闻、舆情、融资并购与价格指标采集。
+
+industries:
+  - code: new_energy
+    name: 新能源
+    level: 1
+    parent_code: ""
+    aliases: [新能源, 清洁能源, 绿色能源]
+    enabled: true
+    priority: P0
+    children:
+      - code: solar_pv
+        name: 光伏
+        level: 2
+        parent_code: new_energy
+        aliases: [光伏, 太阳能, 光伏组件, 光伏电池, 硅料]
+        enabled: true
+      - code: lithium_battery
+        name: 锂电
+        level: 2
+        parent_code: new_energy
+        aliases: [锂电, 动力电池, 储能电池, 锂离子电池]
+        enabled: true
+      - code: energy_storage
+        name: 储能
+        level: 2
+        parent_code: new_energy
+        aliases: [储能, 新型储能, 电化学储能, 工商业储能]
+        enabled: true
+      - code: wind_power
+        name: 风电
+        level: 2
+        parent_code: new_energy
+        aliases: [风电, 海上风电, 陆上风电, 风力发电]
+        enabled: true
+      - code: hydrogen_energy
+        name: 氢能
+        level: 2
+        parent_code: new_energy
+        aliases: [氢能, 燃料电池, 制氢, 储氢, 加氢站]
+        enabled: true
+
+  - code: semiconductor
+    name: 半导体
+    level: 1
+    parent_code: ""
+    aliases: [半导体, 集成电路, 芯片]
+    enabled: true
+    priority: P0
+    children:
+      - code: chip_design
+        name: 芯片设计
+        level: 2
+        parent_code: semiconductor
+        aliases: [芯片设计, IC设计, SoC设计, EDA]
+        enabled: true
+      - code: wafer_fab
+        name: 晶圆制造
+        level: 2
+        parent_code: semiconductor
+        aliases: [晶圆制造, 晶圆厂, foundry, 晶圆代工]
+        enabled: true
+      - code: packaging_testing
+        name: 封装测试
+        level: 2
+        parent_code: semiconductor
+        aliases: [封装测试, 封测, 半导体封装]
+        enabled: true
+      - code: semiconductor_equipment
+        name: 半导体设备
+        level: 2
+        parent_code: semiconductor
+        aliases: [半导体设备, 刻蚀设备, 薄膜设备, 光刻设备]
+        enabled: true
+      - code: semiconductor_materials
+        name: 半导体材料
+        level: 2
+        parent_code: semiconductor
+        aliases: [半导体材料, 光刻胶, 靶材, 硅片, 电子特气]
+        enabled: true
+
+  - code: biopharma
+    name: 医药健康
+    level: 1
+    parent_code: ""
+    aliases: [医药健康, 生物医药, 医疗健康]
+    enabled: true
+    priority: P0
+    children:
+      - code: innovative_drugs
+        name: 创新药
+        level: 2
+        parent_code: biopharma
+        aliases: [创新药, 小分子药, 生物药, 新药研发]
+        enabled: true
+      - code: medical_devices
+        name: 医疗器械
+        level: 2
+        parent_code: biopharma
+        aliases: [医疗器械, 医疗设备, 医用耗材, 体外诊断]
+        enabled: true
+      - code: cxo
+        name: CXO
+        level: 2
+        parent_code: biopharma
+        aliases: [CXO, CRO, CMO, CDMO, 医药外包]
+        enabled: true
+      - code: in_vitro_diagnostics
+        name: IVD
+        level: 2
+        parent_code: biopharma
+        aliases: [IVD, 体外诊断, 分子诊断, 诊断试剂]
+        enabled: true
+      - code: digital_health
+        name: 数字医疗
+        level: 2
+        parent_code: biopharma
+        aliases: [数字医疗, 互联网医疗, AI医疗, 医疗信息化]
+        enabled: true
+
+  - code: auto_industry
+    name: 汽车
+    level: 1
+    parent_code: ""
+    aliases: [汽车, 汽车产业, 乘用车, 商用车]
+    enabled: true
+    priority: P0
+    children:
+      - code: ev
+        name: 新能源汽车
+        level: 2
+        parent_code: auto_industry
+        aliases: [新能源汽车, 电动车, EV, 插混]
+        enabled: true
+      - code: passenger_vehicle
+        name: 乘用车
+        level: 2
+        parent_code: auto_industry
+        aliases: [乘用车, 轿车, SUV, MPV]
+        enabled: true
+      - code: commercial_vehicle
+        name: 商用车
+        level: 2
+        parent_code: auto_industry
+        aliases: [商用车, 重卡, 轻卡, 客车]
+        enabled: true
+      - code: auto_parts
+        name: 汽车零部件
+        level: 2
+        parent_code: auto_industry
+        aliases: [汽车零部件, 汽配, 汽车供应链]
+        enabled: true
+      - code: intelligent_driving
+        name: 智能驾驶
+        level: 2
+        parent_code: auto_industry
+        aliases: [智能驾驶, 自动驾驶, 智驾, ADAS]
+        enabled: true
+
+  - code: advanced_manufacturing
+    name: 高端制造
+    level: 1
+    parent_code: ""
+    aliases: [高端制造, 智能制造, 先进制造]
+    enabled: true
+    priority: P1
+    children:
+      - code: industrial_robot
+        name: 工业机器人
+        level: 2
+        parent_code: advanced_manufacturing
+        aliases: [工业机器人, 协作机器人, 机器人本体]
+        enabled: true
+      - code: industrial_automation
+        name: 工业自动化
+        level: 2
+        parent_code: advanced_manufacturing
+        aliases: [工业自动化, PLC, 伺服, 工控]
+        enabled: true
+      - code: cnc_machine_tools
+        name: 数控机床
+        level: 2
+        parent_code: advanced_manufacturing
+        aliases: [数控机床, 高端机床, CNC]
+        enabled: true
+      - code: additive_manufacturing
+        name: 增材制造
+        level: 2
+        parent_code: advanced_manufacturing
+        aliases: [增材制造, 3D打印]
+        enabled: true
+
+  - code: petrochemical
+    name: 石化化工
+    level: 1
+    parent_code: ""
+    aliases: [石化化工, 化工, 石油化工]
+    enabled: true
+    priority: P0
+    children:
+      - code: basic_chemicals
+        name: 基础化工
+        level: 2
+        parent_code: petrochemical
+        aliases: [基础化工, 大宗化学品, 无机化工]
+        enabled: true
+      - code: fine_chemicals
+        name: 精细化工
+        level: 2
+        parent_code: petrochemical
+        aliases: [精细化工, 专用化学品, 电子化学品]
+        enabled: true
+      - code: new_materials
+        name: 新材料
+        level: 2
+        parent_code: petrochemical
+        aliases: [新材料, 高分子材料, 先进材料]
+        enabled: true
+      - code: fertilizers_pesticides
+        name: 化肥农药
+        level: 2
+        parent_code: petrochemical
+        aliases: [化肥, 农药, 农化]
+        enabled: true
+
+  - code: steel_nonferrous
+    name: 钢铁有色
+    level: 1
+    parent_code: ""
+    aliases: [钢铁有色, 黑色金属, 有色金属]
+    enabled: true
+    priority: P1
+    children:
+      - code: steel
+        name: 钢铁
+        level: 2
+        parent_code: steel_nonferrous
+        aliases: [钢铁, 粗钢, 螺纹钢, 板材]
+        enabled: true
+      - code: copper_aluminum
+        name: 铜铝
+        level: 2
+        parent_code: steel_nonferrous
+        aliases: [铜, 电解铜, 铝, 电解铝, 铝加工]
+        enabled: true
+      - code: rare_earth
+        name: 稀土
+        level: 2
+        parent_code: steel_nonferrous
+        aliases: [稀土, 稀有金属, 磁材]
+        enabled: true
+      - code: lithium_cobalt_nickel
+        name: 锂钴镍
+        level: 2
+        parent_code: steel_nonferrous
+        aliases: [锂, 钴, 镍, 盐湖提锂]
+        enabled: true
+
+  - code: power_utility
+    name: 电力公用事业
+    level: 1
+    parent_code: ""
+    aliases: [电力公用事业, 电力, 公用事业]
+    enabled: true
+    priority: P1
+    children:
+      - code: thermal_power
+        name: 火电
+        level: 2
+        parent_code: power_utility
+        aliases: [火电, 燃煤发电, 煤电]
+        enabled: true
+      - code: hydropower_nuclear
+        name: 水电核电
+        level: 2
+        parent_code: power_utility
+        aliases: [水电, 核电]
+        enabled: true
+      - code: power_grid
+        name: 电网
+        level: 2
+        parent_code: power_utility
+        aliases: [电网, 配网, 输配电, 特高压]
+        enabled: true
+      - code: virtual_power_plant
+        name: 虚拟电厂
+        level: 2
+        parent_code: power_utility
+        aliases: [虚拟电厂, 需求响应, 电力现货]
+        enabled: true
+
+  - code: logistics_supply_chain
+    name: 物流供应链
+    level: 1
+    parent_code: ""
+    aliases: [物流供应链, 物流, 供应链]
+    enabled: true
+    priority: P1
+    children:
+      - code: express_delivery
+        name: 快递物流
+        level: 2
+        parent_code: logistics_supply_chain
+        aliases: [快递, 快运, 物流配送]
+        enabled: true
+      - code: cold_chain
+        name: 冷链物流
+        level: 2
+        parent_code: logistics_supply_chain
+        aliases: [冷链, 冷链物流, 冷库]
+        enabled: true
+      - code: warehousing
+        name: 仓储供应链
+        level: 2
+        parent_code: logistics_supply_chain
+        aliases: [仓储, 供应链管理, 仓配]
+        enabled: true
+      - code: port_shipping
+        name: 港口航运
+        level: 2
+        parent_code: logistics_supply_chain
+        aliases: [港口, 航运, 集装箱运输, 干散货]
+        enabled: true
+
+  - code: digital_economy
+    name: 数字经济
+    level: 1
+    parent_code: ""
+    aliases: [数字经济, 平台经济, 数字产业]
+    enabled: true
+    priority: P1
+    children:
+      - code: cloud_computing
+        name: 云计算
+        level: 2
+        parent_code: digital_economy
+        aliases: [云计算, 云服务, IaaS, PaaS]
+        enabled: true
+      - code: ai
+        name: 人工智能
+        level: 2
+        parent_code: digital_economy
+        aliases: [人工智能, 大模型, AI, AIGC]
+        enabled: true
+      - code: industrial_internet
+        name: 工业互联网
+        level: 2
+        parent_code: digital_economy
+        aliases: [工业互联网, 工业软件, MES, PLM]
+        enabled: true
+      - code: cyber_security
+        name: 网络安全
+        level: 2
+        parent_code: digital_economy
+        aliases: [网络安全, 数据安全, 信创安全]
+        enabled: true
